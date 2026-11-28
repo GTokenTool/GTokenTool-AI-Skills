@@ -1,0 +1,23 @@
+Copyright (c) 2026 GTokenTool. All rights reserved.
+
+本仓库中的 skill 定义与脚本，可供个人和项目方在与 GTokenTool 平台交互时使用。
+
+未经 GTokenTool 书面授权，不得：
+
+- 再分发、镜像或打包发布本仓库内容
+- 以本仓库内容为基础提供收费服务或产品
+
+使用这些 skill 发起的链上操作（预览、签名、广播）由使用者自行负责。
+
+---
+
+Copyright (c) 2026 GTokenTool. All rights reserved.
+
+The skill definitions and scripts in this repository may be used by individuals and projects to interact with the GTokenTool platform.
+
+Without prior written permission from GTokenTool, you may not:
+
+- redistribute, mirror or repackage this repository
+- offer paid services or products based on this repository
+
+On-chain actions initiated through these skills (preview, signing, broadcast) are the user's own responsibility.
