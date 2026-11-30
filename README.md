@@ -50,8 +50,8 @@ The skill stops and asks when the project URL, the share count, or the order sid
 
 - Platform: https://www.gtokentool.com/
 - Docs: https://docs.gtokentool.com/
-- Main repo: https://github.com/GTokenTool/GTokenTool-Web
-- Security reports: https://github.com/GTokenTool/GTokenTool-Web/blob/main/SECURITY.md
+- Main repo: https://github.com/GTokenTool/GTokenTool
+- Security reports: https://github.com/GTokenTool/GTokenTool/blob/main/SECURITY.md
 
 ## License
 
