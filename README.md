@@ -22,7 +22,7 @@ Both are BSC mainnet only (chain ID `56`). Testnet deployments can be inspected 
 ## Install
 
 ```bash
-git clone https://github.com/Gtokentool/gtokentool-ai-skills.git
+git clone https://github.com/GTokenTool/GTokenTool-AI-Skills.git
 ```
 
 Copy the two skill folders (`mint-gtokentool-ai-rune`, `trade-gtokentool-fair-launch`) into the skills directory your AI client uses, next to `binance-agentic-wallet`.
@@ -50,8 +50,8 @@ The skill stops and asks when the project URL, the share count, or the order sid
 
 - Platform: https://www.gtokentool.com/
 - Docs: https://docs.gtokentool.com/
-- Main repo: https://github.com/Gtokentool/GTokenTool
-- Security reports: https://github.com/Gtokentool/GTokenTool/blob/main/SECURITY.md
+- Main repo: https://github.com/GTokenTool/GTokenTool-Web
+- Security reports: https://github.com/GTokenTool/GTokenTool-Web/blob/main/SECURITY.md
 
 ## License
 
